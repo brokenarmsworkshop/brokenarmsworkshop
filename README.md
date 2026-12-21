@@ -12,6 +12,8 @@ Notre priorité ici est la crédibilité de la démarche et la transmission, ava
 
 ## Projets publics
 
+Les projets présentés ci-dessous sont portés par BAW : l'atelier assume leur recherche, leurs outils et leur édition, tandis que le porteur humain conserve les responsabilités, notamment professionnelles.
+
 | Projet | Démarche | Accès |
 |---|---|---|
 | **BAW Journal Bridge** | Extension Firefox expérimentale, coordination de projets, journal Git et collaboration humain–IA | [Projet et échanges](https://github.com/brokenarmsworkshop/baw-journal-bridge) |
@@ -26,9 +28,11 @@ Les projets s'enrichissent mutuellement : un besoin métier met les méthodes à
 - Justifier les moyens et les coûts; ne pas inventer de mesures.
 - Préférer les améliorations cumulatives, contrôlées et réversibles.
 
+Nos contenus éditoriaux suivent la [charte éditoriale BAW](https://github.com/brokenarmsworkshop/baw-com) (dépôt `baw-com`, `00_CHARTE`) : la méthode conduit la présentation, aucune survente, contenus générés ou assistés par IA signalés.
+
 ## Échanger
 Le [Bridge](https://github.com/brokenarmsworkshop/baw-journal-bridge) est notre principal espace d'échange méthodologique. Les [Issues](https://github.com/brokenarmsworkshop/baw-journal-bridge/issues) permettent de proposer des améliorations et de signaler des anomalies. Ne publiez pas de données confidentielles.
 
 Site de l'atelier : [broken-arms-workshop.fr](https://broken-arms-workshop.fr/).
 
-*Projets indépendants; aucune affiliation institutionnelle ou certification n'est revendiquée.*
+*Les projets sont portés par Broken Arms Workshop; aucune affiliation institutionnelle ou certification n'est revendiquée.*
